@@ -14,6 +14,16 @@ It picks the resolution, frame rate and audio bitrate that suit the size, checks
 the result, and tries again if it came out too big. Files that already fit are
 left alone, or repackaged without re-encoding if Discord can't preview them (mkv).
 
+## in a browser
+No install: download `discord-video.html`, open it in a current Firefox, Chrome or
+Edge and drop your videos in. Everything runs on your computer and nothing is
+uploaded. It uses the browser's own video encoder, so the command line version
+gives better quality and opens more formats (many H.265 files, for example). Keep
+the format on H.264 there; AV1 and VP9 are very slow in Firefox.
+
+The page includes [Mediabunny](https://github.com/Vanilagy/mediabunny) and its AAC
+encoder, version 1.66.8, both under the MPL 2.0.
+
 ## install
 Needs `ffmpeg` and `ffprobe` 5.1 or newer. `fdkaac` is optional and makes audio
 sound better at low bitrates, if your distro builds it with HE-AAC.
